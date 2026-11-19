@@ -82,17 +82,14 @@
       <point x="299" y="671" type="qcurve"/>
     </contour>
     <contour>
-      <point x="617" y="193" type="line"/>
-      <point x="622" y="202"/>
-      <point x="626" y="209" type="qcurve"/>
-      <point x="629" y="215"/>
-      <point x="625" y="216" type="qcurve"/>
-      <point x="619" y="219"/>
-      <point x="618" y="215" type="qcurve"/>
-      <point x="617" y="215"/>
-      <point x="617" y="214" type="qcurve"/>
-      <point x="617" y="217" type="line"/>
-      <point x="608" y="206"/>
+      <point x="617" y="196" type="line"/>
+      <point x="622" y="205"/>
+      <point x="626" y="212" type="qcurve"/>
+      <point x="629" y="218"/>
+      <point x="625" y="219" type="qcurve"/>
+      <point x="619" y="222"/>
+      <point x="618" y="218" type="qcurve"/>
+      <point x="609" y="207"/>
       <point x="601" y="196" type="qcurve"/>
       <point x="575" y="167"/>
       <point x="526" y="121" type="qcurve"/>
@@ -232,15 +229,14 @@
       <point x="720" y="140" type="qcurve"/>
       <point x="689" y="178"/>
       <point x="665" y="221" type="qcurve"/>
-      <point x="665" y="216" type="line"/>
-      <point x="663" y="220"/>
-      <point x="663" y="221" type="qcurve"/>
-      <point x="661" y="225"/>
-      <point x="657" y="224" type="qcurve"/>
-      <point x="653" y="222"/>
-      <point x="654" y="218" type="qcurve"/>
-      <point x="658" y="205"/>
-      <point x="665" y="189" type="qcurve"/>
+      <point x="663" y="225"/>
+      <point x="663" y="226" type="qcurve"/>
+      <point x="661" y="230"/>
+      <point x="657" y="229" type="qcurve"/>
+      <point x="653" y="227"/>
+      <point x="654" y="223" type="qcurve"/>
+      <point x="658" y="210"/>
+      <point x="665" y="194" type="qcurve"/>
       <point x="665" y="155" type="line"/>
       <point x="665" y="30"/>
       <point x="669" y="-55" type="qcurve"/>
@@ -353,7 +349,7 @@
         <key>formatVersion</key>
         <string>1</string>
         <key>id</key>
-        <string>a7c128fce8fcd2faf9084287556e7f215459bb08c61082f01d93154161be1507da0f90448ab17c3b01f98d7d7b1dbbac811e4bcdb95419595d7f6fe78e589765</string>
+        <string>94c92127c7e8a1aca8ff782a25c1a76d3872a2b69ec5955f6406db7609c1d2bad9f567750ac19e464db66a849a8618629ae7346187dd62e2e69531caba15890b</string>
       </dict>
     </dict>
   </lib>

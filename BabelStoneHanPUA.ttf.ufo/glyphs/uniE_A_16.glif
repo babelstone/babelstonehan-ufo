@@ -44,7 +44,6 @@
       <point x="480" y="342" type="qcurve"/>
       <point x="478" y="335"/>
       <point x="477" y="328" type="qcurve"/>
-      <point x="477" y="334" type="line"/>
       <point x="472" y="306"/>
       <point x="466" y="278" type="qcurve"/>
       <point x="437" y="158"/>
@@ -365,7 +364,7 @@
         <key>formatVersion</key>
         <string>1</string>
         <key>id</key>
-        <string>6aec54c3cb4b58aea0d99f37f11373f71ded8dbf943085f33927ed506a916c113469ccaa67ccb9ddd18491b7765bb4404b7a834d319fd2c15d9afbfdae01aab0</string>
+        <string>0269bc59152902cb036299b2ee8138bd5de9e2304804148c29efc02808f23216d5af6457a57ad4cd3112a118a15d695f5d7fe24a57fe9a6bed0471fc24a1cb2b</string>
       </dict>
     </dict>
   </lib>

@@ -103,8 +103,7 @@
       <point x="761" y="411"/>
       <point x="689" y="398" type="qcurve"/>
       <point x="729" y="266"/>
-      <point x="772" y="187" type="qcurve"/>
-      <point x="772" y="185" type="line"/>
+      <point x="772" y="185" type="qcurve"/>
       <point x="772" y="186"/>
       <point x="773" y="186" type="qcurve"/>
       <point x="837" y="239"/>
@@ -287,7 +286,7 @@
         <key>formatVersion</key>
         <string>1</string>
         <key>id</key>
-        <string>12a80e23effb1a9828cf5debe62e858843d750d5c7da734527d2f0aabb7299b0d4d668aa0fa196f3e89d9ee61d3cb6cbc7ef6668eda4dc131c4219798ec2255f</string>
+        <string>3e5097a2a790efb272f6ec4f76bd5b878ed29f9b29e5688358e0b67b409866001737d5819451549a3c031cba31200242108c4911c6da8637e61e504fe74755da</string>
       </dict>
     </dict>
   </lib>
