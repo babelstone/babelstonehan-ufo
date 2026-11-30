@@ -387,6 +387,7 @@
       <string>u201B7</string>
       <string>u201B8</string>
       <string>u201BA</string>
+      <string>u201BB</string>
       <string>u201BC</string>
       <string>u201BD</string>
       <string>u201BE</string>
@@ -1163,6 +1164,7 @@
       <string>u207BA</string>
       <string>u207BB</string>
       <string>u207BE</string>
+      <string>u207C2</string>
       <string>u207C3</string>
       <string>u207C7</string>
       <string>u207C8</string>
@@ -3299,6 +3301,7 @@
       <string>u21706</string>
       <string>u21707</string>
       <string>u21709</string>
+      <string>u2170A</string>
       <string>u2170D</string>
       <string>u2170E</string>
       <string>u2171A</string>
@@ -3953,6 +3956,7 @@
       <string>u21DBC</string>
       <string>u21DC0</string>
       <string>u21DC2</string>
+      <string>u21DC5</string>
       <string>u21DC7</string>
       <string>u21DC8</string>
       <string>u21DCA</string>
@@ -4068,6 +4072,7 @@
       <string>u21E82</string>
       <string>u21E83</string>
       <string>u21E84</string>
+      <string>u21E85</string>
       <string>u21E86</string>
       <string>u21E88</string>
       <string>u21E8B</string>
@@ -4342,6 +4347,7 @@
       <string>u22089</string>
       <string>u2208C</string>
       <string>u2208F</string>
+      <string>u22091</string>
       <string>u22096</string>
       <string>u2209A</string>
       <string>u2209B</string>
@@ -4351,6 +4357,7 @@
       <string>u220B0</string>
       <string>u220B1</string>
       <string>u220B7</string>
+      <string>u220B9</string>
       <string>u220BA</string>
       <string>u220BD</string>
       <string>u220BF</string>
@@ -4371,6 +4378,7 @@
       <string>u220EE</string>
       <string>u220F0</string>
       <string>u220F4</string>
+      <string>u220F6</string>
       <string>u22101</string>
       <string>u22102</string>
       <string>u22109</string>
@@ -4751,6 +4759,7 @@
       <string>u22512</string>
       <string>u22513</string>
       <string>u22517</string>
+      <string>u22519</string>
       <string>u2251A</string>
       <string>u2251B</string>
       <string>u2251C</string>
@@ -4964,6 +4973,7 @@
       <string>u226D9</string>
       <string>u226DB</string>
       <string>u226DD</string>
+      <string>u226DE</string>
       <string>u226DF</string>
       <string>u226E1</string>
       <string>u226E2</string>
@@ -5010,6 +5020,7 @@
       <string>u22749</string>
       <string>u2274A</string>
       <string>u2274C</string>
+      <string>u22753</string>
       <string>u22754</string>
       <string>u22756</string>
       <string>u22757</string>
@@ -5244,6 +5255,7 @@
       <string>u229D0</string>
       <string>u229D1</string>
       <string>u229D5</string>
+      <string>u229D8</string>
       <string>u229D9</string>
       <string>u229DA</string>
       <string>u229DC</string>
@@ -5316,6 +5328,7 @@
       <string>u22AB1</string>
       <string>u22AB2</string>
       <string>u22AB3</string>
+      <string>u22AB6</string>
       <string>u22AB7</string>
       <string>u22AB8</string>
       <string>u22AB9</string>
@@ -6082,6 +6095,7 @@
       <string>u231EC</string>
       <string>u231ED</string>
       <string>u231F1</string>
+      <string>u231F2</string>
       <string>u231F3</string>
       <string>u231F4</string>
       <string>u231F5</string>
@@ -8305,6 +8319,7 @@
       <string>u24693</string>
       <string>u24694</string>
       <string>u24695</string>
+      <string>u2469B</string>
       <string>u2469F</string>
       <string>u246A5</string>
       <string>u246AA</string>
@@ -8552,6 +8567,7 @@
       <string>u24823</string>
       <string>u2482B</string>
       <string>u2482C</string>
+      <string>u2482D</string>
       <string>u2482E</string>
       <string>u2482F</string>
       <string>u24830</string>
@@ -8993,6 +9009,7 @@
       <string>u24C55</string>
       <string>u24C59</string>
       <string>u24C5D</string>
+      <string>u24C5F</string>
       <string>u24C62</string>
       <string>u24C64</string>
       <string>u24C65</string>
@@ -9024,6 +9041,7 @@
       <string>u24C9E</string>
       <string>u24C9F</string>
       <string>u24CA2</string>
+      <string>u24CA4</string>
       <string>u24CA5</string>
       <string>u24CAC</string>
       <string>u24CAE</string>
@@ -9584,6 +9602,7 @@
       <string>u2525F</string>
       <string>u25260</string>
       <string>u25261</string>
+      <string>u25267</string>
       <string>u25269</string>
       <string>u2526B</string>
       <string>u25270</string>
@@ -9599,6 +9618,7 @@
       <string>u2527F</string>
       <string>u25280</string>
       <string>u25281</string>
+      <string>u25282</string>
       <string>u25285</string>
       <string>u2528B</string>
       <string>u2528C</string>
@@ -10146,6 +10166,7 @@
       <string>u257A9</string>
       <string>u257AA</string>
       <string>u257AB</string>
+      <string>u257AD</string>
       <string>u257AF</string>
       <string>u257B3</string>
       <string>u257B4</string>
@@ -11569,6 +11590,7 @@
       <string>u266CC</string>
       <string>u266CF</string>
       <string>u266D0</string>
+      <string>u266D2</string>
       <string>u266D4</string>
       <string>u266D7</string>
       <string>u266D9</string>
@@ -12834,6 +12856,7 @@
       <string>u27421</string>
       <string>u27422</string>
       <string>u27426</string>
+      <string>u2742E</string>
       <string>u2742F</string>
       <string>u27431</string>
       <string>u27436</string>
@@ -13020,6 +13043,7 @@
       <string>u275A7</string>
       <string>u275AC</string>
       <string>u275AD</string>
+      <string>u275AF</string>
       <string>u275B4</string>
       <string>u275BA</string>
       <string>u275BF</string>
@@ -14477,6 +14501,7 @@
       <string>u28324</string>
       <string>u28325</string>
       <string>u28326</string>
+      <string>u28327</string>
       <string>u28329</string>
       <string>u2832F</string>
       <string>u28330</string>
@@ -15018,6 +15043,7 @@
       <string>u2885E</string>
       <string>u28860</string>
       <string>u28869</string>
+      <string>u2886D</string>
       <string>u28874</string>
       <string>u28875</string>
       <string>u28879</string>
@@ -15789,6 +15815,7 @@
       <string>u28FC4</string>
       <string>u28FC5</string>
       <string>u28FC9</string>
+      <string>u28FCB</string>
       <string>u28FCC</string>
       <string>u28FCD</string>
       <string>u28FCF</string>
@@ -15809,6 +15836,7 @@
       <string>u28FFC</string>
       <string>u28FFD</string>
       <string>u29005</string>
+      <string>u29006</string>
       <string>u29007</string>
       <string>u29008</string>
       <string>u2900B</string>
@@ -16006,6 +16034,7 @@
       <string>u29223</string>
       <string>u29228</string>
       <string>u29229</string>
+      <string>u2922C</string>
       <string>u2922D</string>
       <string>u2922E</string>
       <string>u29231</string>
@@ -16028,6 +16057,7 @@
       <string>u29264</string>
       <string>u29267</string>
       <string>u29268</string>
+      <string>u2926C</string>
       <string>u2926D</string>
       <string>u29271</string>
       <string>u29273</string>
@@ -16099,6 +16129,7 @@
       <string>u2933E</string>
       <string>u29341</string>
       <string>u29344</string>
+      <string>u29345</string>
       <string>u29347</string>
       <string>u29348</string>
       <string>u2934D</string>
@@ -16287,6 +16318,7 @@
       <string>u2951F</string>
       <string>u29522</string>
       <string>u29523</string>
+      <string>u29528</string>
       <string>u2952A</string>
       <string>u2952B</string>
       <string>u29530</string>
@@ -18094,6 +18126,7 @@
       <string>u2A406</string>
       <string>u2A40D</string>
       <string>u2A40E</string>
+      <string>u2A40F</string>
       <string>u2A410</string>
       <string>u2A415</string>
       <string>u2A416</string>
@@ -18305,6 +18338,7 @@
       <string>u2A5CB</string>
       <string>u2A5CF</string>
       <string>u2A5D6</string>
+      <string>u2A5D7</string>
       <string>u2A5DA</string>
       <string>u2A5DC</string>
       <string>u2A5DD</string>
@@ -37960,7 +37994,7 @@
       <string>u33432.var1</string>
     </array>
     <key>public.openTypeHeadModified</key>
-    <string>2026/11/18 01:45:37</string>
+    <string>2026/11/30 00:20:25</string>
     <key>public.openTypePostUnderlinePosition</key>
     <integer>-148</integer>
     <key>public.truetype.instructions</key>
