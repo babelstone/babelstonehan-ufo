@@ -34265,6 +34265,7 @@
       <string>uni361E.var1</string>
       <string>uni3659.var1</string>
       <string>uni3665.var1</string>
+      <string>uni3693.var1</string>
       <string>uni3778.var1</string>
       <string>uni3778.var2</string>
       <string>uni3779.var1</string>
@@ -34298,6 +34299,8 @@
       <string>uni3B10.var1</string>
       <string>uni3B19.var1</string>
       <string>uni3B39.var1</string>
+      <string>uni3B5F.var1</string>
+      <string>uni3B84.var1</string>
       <string>uni3BED.var1</string>
       <string>uni3C80.var1</string>
       <string>uni3CFD.var1</string>
@@ -34332,6 +34335,7 @@
       <string>uni440B.var1</string>
       <string>uni4420.var1</string>
       <string>uni4443.var1</string>
+      <string>uni44BB.var1</string>
       <string>uni44C1.var1</string>
       <string>uni4504.var1</string>
       <string>uni4525.var1</string>
@@ -34950,7 +34954,7 @@
       <string>uni9FFF.var1</string>
     </array>
     <key>public.openTypeHeadModified</key>
-    <string>2026/12/25 00:20:48</string>
+    <string>2026/12/25 14:41:07</string>
     <key>public.openTypePostUnderlinePosition</key>
     <integer>-148</integer>
     <key>public.truetype.instructions</key>
@@ -35071,6 +35075,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>uni3659</string>
         <key>3665</key>
         <string>uni3665</string>
+        <key>3693</key>
+        <string>uni3693</string>
         <key>3779</key>
         <string>uni3779</string>
         <key>37AA</key>
@@ -35121,6 +35127,10 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>uni3B10</string>
         <key>3B39</key>
         <string>uni3B39</string>
+        <key>3B5F</key>
+        <string>uni3B5F</string>
+        <key>3B84</key>
+        <string>uni3B84</string>
         <key>3BED</key>
         <string>uni3BED</string>
         <key>3C80</key>
@@ -35181,6 +35191,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>uni4420</string>
         <key>4443</key>
         <string>uni4443</string>
+        <key>44BB</key>
+        <string>uni44BB</string>
         <key>44C1</key>
         <string>uni44C1</string>
         <key>4504</key>
@@ -35856,6 +35868,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>uni3659.var1</string>
         <key>3665</key>
         <string>uni3665.var1</string>
+        <key>3693</key>
+        <string>uni3693.var1</string>
         <key>3779</key>
         <string>uni3779.var1</string>
         <key>37AA</key>
@@ -35906,6 +35920,10 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>uni3B19</string>
         <key>3B39</key>
         <string>uni3B39.var1</string>
+        <key>3B5F</key>
+        <string>uni3B5F.var1</string>
+        <key>3B84</key>
+        <string>uni3B84.var1</string>
         <key>3BED</key>
         <string>uni3BED.var1</string>
         <key>3C80</key>
@@ -35968,6 +35986,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>uni4420.var1</string>
         <key>4443</key>
         <string>uni4443.var1</string>
+        <key>44BB</key>
+        <string>uni44BB.var1</string>
         <key>4504</key>
         <string>uni4504.var1</string>
         <key>452D</key>
