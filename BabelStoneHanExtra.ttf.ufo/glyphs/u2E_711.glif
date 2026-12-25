@@ -171,17 +171,17 @@
     </contour>
     <contour>
       <point x="667" y="627" type="line"/>
-      <point x="665" y="672"/>
-      <point x="664" y="702" type="qcurve"/>
-      <point x="663" y="720"/>
-      <point x="673" y="716" type="qcurve"/>
-      <point x="729" y="698"/>
-      <point x="750" y="686" type="qcurve"/>
-      <point x="761" y="678"/>
-      <point x="751" y="674" type="qcurve"/>
-      <point x="720" y="657"/>
-      <point x="719" y="653" type="qcurve"/>
-      <point x="717" y="652"/>
+      <point x="665" y="664"/>
+      <point x="664" y="694" type="qcurve"/>
+      <point x="663" y="712"/>
+      <point x="673" y="708" type="qcurve"/>
+      <point x="729" y="690"/>
+      <point x="750" y="678" type="qcurve"/>
+      <point x="761" y="670"/>
+      <point x="751" y="666" type="qcurve"/>
+      <point x="720" y="649"/>
+      <point x="719" y="645" type="qcurve"/>
+      <point x="717" y="644"/>
       <point x="717" y="627" type="qcurve"/>
       <point x="805" y="627" type="line"/>
       <point x="811" y="627"/>
@@ -380,7 +380,7 @@
         <key>formatVersion</key>
         <string>1</string>
         <key>id</key>
-        <string>2d49ab9036de27eb753c50c53c9db797a7093c37a6b093d13b63997eee67a4b7dada037edd356f5f9320ca1f4c619c926061764c8a15f4dc5a5bb3264f5cdaab</string>
+        <string>9ef1d6822292fa36a99b3a1723af923d6dbfd4943b4ddfc1d57391d5be545cedca9c5b2a43141d20fe10c6f88969c2a2343c1c18a12b02563f084e731024c673</string>
       </dict>
     </dict>
   </lib>
