@@ -53,6 +53,13 @@
       <point x="548" y="637"/>
       <point x="532" y="636" type="qcurve"/>
       <point x="453" y="636" type="line"/>
+      <point x="453" y="445" type="line"/>
+      <point x="520" y="459" type="line"/>
+      <point x="534" y="462"/>
+      <point x="535" y="452" type="qcurve"/>
+      <point x="536" y="441"/>
+      <point x="520" y="439" type="qcurve"/>
+      <point x="453" y="421" type="line"/>
       <point x="453" y="360" type="line"/>
     </contour>
     <contour>
@@ -357,7 +364,7 @@
         <key>formatVersion</key>
         <string>1</string>
         <key>id</key>
-        <string>4fc710aae6a327a68e0c77abdd604325b15ac2ec2bf072787f0a6d5469d0737030f2f8d6e6c3225d835502310aa0ecfc2f6fd629a4feadb56f71af8e31102a79</string>
+        <string>2fccc87bf91c58e84ca1f24a673e39bffaad32615c9c5ff4882e1b609d3499c3164acaa17278d4f0fcde157a23e458425aeebad50fde58e23acb6a1ca4d32b14</string>
       </dict>
     </dict>
   </lib>

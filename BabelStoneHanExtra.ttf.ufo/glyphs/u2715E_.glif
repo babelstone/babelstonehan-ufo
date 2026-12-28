@@ -53,6 +53,13 @@
       <point x="548" y="652"/>
       <point x="532" y="651" type="qcurve"/>
       <point x="453" y="651" type="line"/>
+      <point x="453" y="495" type="line"/>
+      <point x="520" y="509" type="line"/>
+      <point x="534" y="512"/>
+      <point x="535" y="502" type="qcurve"/>
+      <point x="536" y="492"/>
+      <point x="520" y="490" type="qcurve"/>
+      <point x="453" y="472" type="line"/>
       <point x="453" y="442" type="line"/>
     </contour>
     <contour>
@@ -284,6 +291,13 @@
       <point x="548" y="194"/>
       <point x="532" y="193" type="qcurve"/>
       <point x="453" y="193" type="line"/>
+      <point x="453" y="37" type="line"/>
+      <point x="520" y="51" type="line"/>
+      <point x="534" y="54"/>
+      <point x="535" y="44" type="qcurve"/>
+      <point x="536" y="34"/>
+      <point x="520" y="32" type="qcurve"/>
+      <point x="453" y="14" type="line"/>
       <point x="453" y="-36" type="line"/>
     </contour>
     <contour>
@@ -477,7 +491,7 @@
         <key>formatVersion</key>
         <string>1</string>
         <key>id</key>
-        <string>e8ba4f4753ba57baa8bf37ce7dddcf279386963362a9273e74f86ae01b973f9ac62f4c2a4b2609ab1ff5f17560fe901bf2c4540fe8805f3454d292039175aa69</string>
+        <string>01d22a8063f99f4921036e8944261fe8d9ecab1c8c8ec8329311070b542a08ec8a698b6b007c629d53304da3dbe8fba2fdfa63393efd00ebd1df461559d1a25a</string>
       </dict>
     </dict>
   </lib>
