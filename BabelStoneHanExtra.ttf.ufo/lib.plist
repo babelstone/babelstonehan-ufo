@@ -38111,6 +38111,7 @@
       <string>u23FD5.var1</string>
       <string>u23FFD.var1</string>
       <string>u24000.var1</string>
+      <string>u24021.var1</string>
       <string>u2419B.var1</string>
       <string>u241C6.var1</string>
       <string>u241D2.var1</string>
@@ -38676,7 +38677,7 @@
       <string>u33432.var1</string>
     </array>
     <key>public.openTypeHeadModified</key>
-    <string>2027/01/01 15:40:16</string>
+    <string>2027/01/01 21:39:17</string>
     <key>public.openTypePostUnderlinePosition</key>
     <integer>-148</integer>
     <key>public.truetype.instructions</key>
@@ -38947,6 +38948,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>u21E8E</string>
         <key>21EBD</key>
         <string>u21EBD</string>
+        <key>21FE4</key>
+        <string>u21FE4</string>
         <key>22004</key>
         <string>u22004</string>
         <key>22037</key>
@@ -39143,6 +39146,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>u23FFD</string>
         <key>24000</key>
         <string>u24000</string>
+        <key>24021</key>
+        <string>u24021</string>
         <key>2419B</key>
         <string>u2419B</string>
         <key>241D2</key>
@@ -40369,7 +40374,7 @@ ENDF[ ]	/* EndFunctionDefinition */
         <key>21EBD</key>
         <string>u21EBD.var1</string>
         <key>21FE4</key>
-        <string>u21FE4</string>
+        <string>u21FE4.var1</string>
         <key>22004</key>
         <string>u22004.var1</string>
         <key>22037</key>
@@ -40568,6 +40573,8 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>u23FFD.var1</string>
         <key>24000</key>
         <string>u24000.var1</string>
+        <key>24021</key>
+        <string>u24021.var1</string>
         <key>2419B</key>
         <string>u2419B.var1</string>
         <key>241C6</key>
@@ -41667,8 +41674,6 @@ ENDF[ ]	/* EndFunctionDefinition */
         <string>u212A2.var2</string>
         <key>21DE4</key>
         <string>u21DE4</string>
-        <key>21FE4</key>
-        <string>u21FE4.var1</string>
         <key>22004</key>
         <string>u22004.var2</string>
         <key>22843</key>
